@@ -105,13 +105,23 @@ class _Greeting extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          '$salutation$first ☕',
-          style: const TextStyle(
-            color: BrewColors.textSecondary,
-            fontSize: 15,
-            fontWeight: FontWeight.w600,
-          ),
+        Row(
+          children: [
+            Text(
+              '$salutation$first',
+              style: const TextStyle(
+                color: BrewColors.textSecondary,
+                fontSize: 15,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+            const SizedBox(width: 6),
+            const Icon(
+              Icons.local_cafe_rounded,
+              size: 16,
+              color: BrewColors.amber,
+            ),
+          ],
         ),
         const SizedBox(height: 4),
         ShaderMask(
